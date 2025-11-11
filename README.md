@@ -129,8 +129,8 @@ The application features:
 - **Right Panel**: Players Records table displaying all entries
 - **Color Scheme**: Purple and blue themed interface
 
-## 👨‍💻 Author
-**PRAVEEN** (Ajaykumar303-AK)
+## 👨‍💻  
+**Ajaykumar303-AK**
 
 ## 📝 License
 This project is open source and available for educational purposes.
