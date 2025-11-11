@@ -129,7 +129,7 @@ The application features:
 - **Right Panel**: Players Records table displaying all entries
 - **Color Scheme**: Purple and blue themed interface
 
-## 👨‍💻  
+## 👨‍💻   Author
 **Ajaykumar303-AK**
 
 ## 📝 License
